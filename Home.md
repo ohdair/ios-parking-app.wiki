@@ -13,7 +13,7 @@ Welcome to the ios-parking-app wiki!
 날짜 | 주제 | 회의록
 -- | -- | --
 23-05-18 | 앱 설정 및 API 신청 | [1차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-18)
-
+23-05-21 | API 통신 | [2차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-21)
 
 
 ### 💡 버그 리포트
