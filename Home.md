@@ -1,5 +1,14 @@
 Welcome to the ios-parking-app wiki!
 
+### 💡 혼자하는 회의
+
+날짜 | 주제 | 회의록
+-- | -- | --
+23-04-24 | API KEY 발급 및 모델 구현 | [1차 회의]()
+23-04-27 | Networking 및 URL 생성 | [2차 회의]()
+
+
+
 추가 공부를 해야 하는 부분:
 1. App Delegate, SenceDelegate의 다른 점은? - main 스토리보드 지웠으면서 rootViewController 설정
 2. URLSessionDataTask 중간에 중지하도록 하는 것에 대해서
