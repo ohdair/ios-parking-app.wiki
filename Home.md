@@ -12,8 +12,8 @@ Welcome to the ios-parking-app wiki!
 ### 💡 혼자하는 회의
 날짜 | 주제 | 회의록
 -- | -- | --
-23-04-24 | API KEY 발급 및 모델 구현 | [1차 회의]()
-23-04-27 | Networking 및 URL 생성 | [2차 회의]()
+23-05-18 | 앱 설정 및 API 신청 | [1차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-18)
+
 
 
 ### 💡 버그 리포트
