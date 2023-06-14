@@ -2,11 +2,12 @@ Welcome to the ios-parking-app wiki!
 
 ### 💡 그라운드 룰
 ```
-정해진 기간 (23. 05. 17. ~ 23. 05. 31.)
+1차 완성 기간 (23. 05. 17. ~ 23. 05. 31.)
  --> 설계
  --> 1주차 공공데이터 API 확인
  --> 2주차 데이터 설계 및 관리
  --> 3주차 뷰 생성
+2차 리팩터링 기간 (23. 06. 07. ~
 ```
 
 ### 💡 혼자하는 회의
@@ -16,6 +17,7 @@ Welcome to the ios-parking-app wiki!
 23-05-21 | API 통신 | [2차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-21)
 23-05-24 | 데이터 변환 | [3차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-24)
 23-05-29 | 코어 데이터 트러블 | [4차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-29)
+23-06-07 | 에러 해결 | [5차 회의](https://github.com/ohdair/ios-parking-app/wiki/2023-05-29)
 
 ### 💡 버그 리포트
 
