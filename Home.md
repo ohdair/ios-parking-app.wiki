@@ -22,6 +22,9 @@ Welcome to the ios-parking-app wiki!
 
 ### 💡 버그 리포트
 
+- HTTP의 통신은 보안상 차단 - [이동](https://github.com/ohdair/ios-parking-app/wiki/2023-05-21)
+
+- URL로 변환 과정에서 Encoding된 문자를 Encoding - [이동](https://github.com/ohdair/ios-parking-app/wiki/2023-05-21)
 
 ### 💡 개발 문서화
 
